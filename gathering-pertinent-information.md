@@ -41,13 +41,115 @@ any design from Solidworks to be fabricate.
 ![](https://i.pinimg.com/originals/a4/63/9d/a4639d499d14aaedc7b6ce3637c1c301.jpg)
 
 
+
 |SL no.|components|
 |-|-|
 |1.|D.C Battery|
 |2.|Arduino uno|
 |3.|Breadboard|
 |4.|Gripper|
-|5.|
+|5.|Bearings|
+|6.|sensors|
+|7.|wires|
+|8.|D.C motors|
+
+### Motor Selection
+### 3.6.1 Gripper joint:
+
+A standard mini servo gripper template from Lynxmotion
+®
+ Robotics was used toimplement the gripper design. It is based around two counter-rotating gears which uselevers to make the grippers open and close laterally (Lynxmotion.com, 2013).The design uses a Hitec
+®
+ HS-225MG servo. Thus, a Hitec
+®
+ HS-225MG servo wasselected to provide the needed torque for the opening and closing of the gripper jaws.Note: The 'MG' added to the servo name is an abbreviation for 'Metal Gear'. Itindicates that the drive gears of the servo are made of metals as opposed to plasticsused for most standard servos.
+ 
+79
+### 3.6.2 Wrist joint:
+
+Total resistive torque at wrist joint = T
+4g
+ + T
+4i
+ = 6.012 x 10
+-5
+N-m or 6.012 x10
+-4
+kg-cmThus a Hitec
+®
+ HS-225MG servo with a torque rating of 3.9kg.cm was selected toprovide sufficient torque at the joint.
+
+### 3.6.3 Elbow Joint:
+
+Total resistive torque at elbow joint = T
+3g
+ + T
+3i
+ T
+3g
+= 0.2707N.mT
+3i
+= 0.0049N.mHence;Resistive torque at elbow joint = 0.2707N.m +0.0049N.m = 0.2756N.m or2.756kg.cm. Thus a Hitec
+®
+ HS-422 standard servo with a torque rating of 3.30kg.cmat 4.8volts was selected to provide the torque needed at the joint location.The extra torque of 0.544kg.cm caters for the extra resistive torque due to inertia ofthe payload, servo bearing friction, irregularities in the robot frame design and futuremodifications of the arm design.
+
+### 3.6.4 Shoulder Joint:
+
+Total resistive torque at shoulder joint = T
+2g
+ + T
+2i
+ T
+2g
+= 0.5903N.mT
+2i
+= 0.0152N.mHence;Resistive torque at shoulder joint = 0.6055N.m or 6.055kg.cm
+ 
+80Thus a Hitec
+®
+ HS-645MG Ultra Torque servo with a torque rating of 7.70kg.cm at4.8volts was selected to provide the torque needed at the joint location. The extratorque of 1.645kg.cm caters for the extra resistive torque due to inertia of the payload,servo bearing friction and irregularities in the robot frame design.
+
+### 3.6.5 Base Joint:
+
+Total resistive torque at base joint = T
+1g
+ + T
+1i
+= 0.0304N.m or 0.3040kg.cmThus a Hitec
+®
+ HS-422 servo with a torque rating of 3.30kg.cm at 4.8volts wasselected to provide the torque needed at the joint location.The properties of the selected servos are highlighted in Table 3.2 while their picturesare shown in Figure 3. 17.
+,9 Se$*o Cont$olle$ Sele!t(on
+A servo motor is controlled by sending a series of pulses to it. This is called PulseWidth Modulation (PWM) signal. A pulse is sent to the servo every 20 milliseconds.Depending on the pulse width (duration of the pulse), the motor spline or shaft movesto a position within a 180-degree range. For a hitec
+®
+ servo, a 0.9 millisecond (900µs)pulse moves the motor to 0 degrees, a 2.1 millisecond (2100 µs) pulse moves it to 180degrees. Any pulse between 900µs and 2100µs moves the motor to a positionproportionally between 0 and 180 degrees (Sullivan and Igoe, 2004).A servo controller is a circuit arrangement that generates the PWM signals that controlthe servo motors based on instructions from a micro-controller or a computer.
+
+## References
+
+Adebola, S. O. (2012).
+'Design of an improvised robot arm system'.
+ BSc. thesis,Obafemi Awolowo University, Ile-Ife.Adekoya, A. A. (2001).
+Fuzzy Control Design of a Robotic Arm.
+ BSc. Thesis,Obafemi Awolowo University, Department of Mechanical Engineering, Ile- Ife.Adhikari, U., Islam, M. M., Noser, J., & Puliafico, K. (2010).
+'Elderly Assist Robot'.
+ Worcester Polytechnic Institute, Worcester.Akinwale, O. B. (2011).
+'Development of a robust ILab platform for conductingrobotic arm experiments'. M.Sc. thesis.
+ MSc. Thesis, Obafemi AwolowoUniversity, Electronic and Electrical Engineering, Ile-Ife.Angelo, J. A. (2007).
+ Robotics: A Reference Guide to the New Technology.
+ Westport:Greenwood Press.Benenson, W., Harris, J. W., Stöcker, H., & Lutz, H. (2006).
+ Handbook of Physics.
+ New York: Springer Publishing.Blackmore, M., Furniss, J., & Ochsner, S. (2009).
+'5 DOF Robotic Arm'.
+ Poland StateUniversity, Embedded Robotics, Poland.Boedeker.com. (2013).
+ Acrylic PMMA (Polymethyl-Methacrylate) Specifications
+.Boedeker Plastics, Inc.: http://www.boedeker.com/acryl_p.htm. AccessedAugust 19, 2013.Carlson, M., Donley, E., Graf, K., & Jones, T. (2013).
+ Helping Hand : Senior DesignFinal Documentation.
+ Orlando: University of Central Florida.Chen, C., Huang, H., & Wan, T. (2006).
+'Omnidirectional Mobile Home Care Robot'.
+ National Chung-Hsing University, Department of Electrical Engineering,Taichung.Corke, P. (2011).
+ Robotics, Vision and Control Fundamental Algorithms in MATLAB.
+ (B. Siciliano, O. Khatib, & F. Groen, Eds.) Berlin: Springer-Verlag
+
+
 
 
 
