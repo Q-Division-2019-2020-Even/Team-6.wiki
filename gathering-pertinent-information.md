@@ -40,7 +40,24 @@ Basically, mechanical part of robotic arm can be bought at fabricating company w
 any design from Solidworks to be fabricate.
 ![](https://i.pinimg.com/originals/a4/63/9d/a4639d499d14aaedc7b6ce3637c1c301.jpg)
 
+## Actuators:
+Actuators for each movement of degrees.Our topic is of 5 degrees of freedom so we require 5 actuators.
+Actuators play the same role the muscles play in the human arm - they convert storedenergy into movement. Actuators are used to move a robot’s manipulator joints.
 
+## Types of actuators:
+![](https://lh3.googleusercontent.com/proxy/345getOyQ2b0pJHqGoBMFSaikjVYvfas0TQ5Q_X28BrvnpOJnBULK95y1wVBBk2JYREboA6jeQVToR_HELZkuY4_Tu9wxdtvkaum085ZdGZaEIB32gA6AwpHVPAo)
+### 1.pneumatic actuators:
+ Pneumatic actuators employ apressurized gas to move the manipulator joint. They are inexpensive and simple, buttheir movement is not precise .
+
+![](https://www.engineersedge.com/hydraulic/images/hydrau3.gif)
+
+### 2.hydraulic actuators:
+Hydraulic actuators on the other hand employ a pressurized liquid (typically oil)
+ to move the manipulator joint. They are quite common and offer very large forcecapability as well as high power-to-weight ratios.The main **disadvantages** of hydraulic actuators are their accompanying apparatus (ﬂuid pumps and storage tanks)and problems with ﬂuid leaks .
+
+![](https://actuatedvalvesupplies.com/app/uploads/2018/12/AVA-TCR60-Image-2-600x400.png)
+### 3.Electrical actuators:
+Electric motor-driven actuators provide smoother movements, can be controlled veryaccurately, and are very reliable. However, these actuators cannot deliver as muchpower as hydraulic actuators of comparable mass. Nevertheless, for modest poweractuator functions, electrical actuators are often preferred. The various types ofelectric motors used as actuators for robotic applications are direct current (dc)motors, stepper motors and servo motors .
 
 |SL no.|components|
 |-|-|
@@ -52,6 +69,39 @@ any design from Solidworks to be fabricate.
 |6.|sensors|
 |7.|wires|
 |8.|D.C motors|
+
+## cost:
+|sL.no.|parts/components|price|
+|-|-|-|
+|1.|Breadboard|130-450rs|
+|2.|arduino|500-750
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+rs|
+|3.|D.C motors|129-300rs|
+|4.|D.C battery|290-500rs|
+|5.|Wires|50-100rs|
+|6.|sensors|199rs|
 
 ### Motor Selection
 ### 3.6.1 Gripper joint:
