@@ -59,49 +59,32 @@ Hydraulic actuators on the other hand employ a pressurized liquid (typically oil
 ### 3.Electrical actuators:
 Electric motor-driven actuators provide smoother movements, can be controlled veryaccurately, and are very reliable. However, these actuators cannot deliver as muchpower as hydraulic actuators of comparable mass. Nevertheless, for modest poweractuator functions, electrical actuators are often preferred. The various types ofelectric motors used as actuators for robotic applications are direct current (dc)motors, stepper motors and servo motors .
 
-|SL no.|components|
-|-|-|
-|1.|D.C Battery|
-|2.|Arduino uno|
-|3.|Breadboard|
-|4.|Gripper|
-|5.|Bearings|
-|6.|sensors|
-|7.|wires|
+|SL no.|components|Mechanism|
+|-|-|-|
+|1.|D.C Battery|power supply|
+|2.|Arduino uno|it is the micropocessor,graphics processing|
+|3.|Breadboard|Gives an easy  circiting way|
+|4.|Gripper||Holds the package properly|
+|5.|Ball Bearings|reduces friction,helps in rotation|
+|6.|sensors|Detcts the item to be placed|
+|7.|wires|carries current|
 |8.|D.C motors|
+|9|Matllab|used in proogramming devices|
+|10.|usb cable|used foe connections|
+
 
 ## cost:
 |sL.no.|parts/components|price|
 |-|-|-|
 |1.|Breadboard|130-450rs|
-|2.|arduino|500-750
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-rs|
+|2.|arduino|500-750rs|
 |3.|D.C motors|129-300rs|
 |4.|D.C battery|290-500rs|
 |5.|Wires|50-100rs|
 |6.|sensors|199rs|
+
+
+
 
 ### Motor Selection
 ### 3.6.1 Gripper joint:
