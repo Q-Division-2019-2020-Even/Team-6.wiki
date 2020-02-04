@@ -2,15 +2,48 @@
          In car manufacturing industry there is need for a machine which is able to pick the objects from different directions and drop the objects in the assembly line.Because of increasing demand, the owner wishes to go for automatic robotic arm to satisfy increasing demand.
 
 
-|Objectives|Constaints|Functions|
-|----------|----------|---------|
-|Machine should be semi automatic|The machine should works for 3 hours continuously|Should pick the objects|
-|Machine should be stationary|Should not exceed 4 cubic ft|repeatable movement|
-|Machine should be user friendly|Machine should lift and drop 3 objects in 5 minute|Should hold objects tightly|
-||Cost of the machine should be within Rs 50000|Should recognize assembly line|
-||One object to be should be lift and drop|Notification for overload|
-|||Handling the object|
-|||Identify the volume of the object|
+|Slno|Questions|Answer|Objective/Function/constraints|
+|--|----------|----------|---------|
+|1|Machine should be semi automatic|The machine should be  semi automatic.|objective|
+|2|Machine should be fixed or portable|The machine should be stationary|objective|
+|3|What should be size of the machine|5 cubic ft|Constraint|
+|4|picking and dropping rate|should pick and drop 3 objects in 5 min|constraints|
+|5|what kind of objects should machine pick|light weight object|constraint|
+|6|What is deadline for this project|3 months|constraints|
+|7|How much machine can cost|4000 Rs|Constraints|
+|8|What other features do want?|repeatable movement,notification for overload,should recognize assembly line|functions|
+
+# Basic Survey and Requirements
+|Sl.no|Observations from surveys|Requirement|
+|-|-|-|
+|1|Working time|The machine should work at least 3 hrs|
+|2|cost|The machine should be built within budget|
+|3|Number of objects should dropped in assembly line|3 objects per min|
+|4|weight of the machine|should be easy to carry|
+# Identifying client's Objectives
+|Sl no|Objectives|
+|-|-|
+|1|Machine should be semi automatic|
+|2|Machine should be stationary|
+|3|Machine should be user friendly|
+|4|5 degrees of freedom robotic arm|
+# Identifying Constraints
+|Sl no|Constraints|
+|-|-|
+|1|Machine should be less weight|
+|2|Should pick 3 objects in 5 min|
+|3|Cost of the machine should be within the 50000|
+|4|size of the machine should be within the 5 cubic ft|
+|5|The machine should work continuously 3 hrs|
+ # Functions
+|Sl no|Functions|
+|-|-|
+|1|repeatable movement|
+|2|should recognize assembly line and drop object in assembly line|
+|3|should hold the objects tightly|
+|4|Have the on/off switch to operate|
+|5|It should return to its original position|
+
 
 
 PROBLEM DEFINITION:
