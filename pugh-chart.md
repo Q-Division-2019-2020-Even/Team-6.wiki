@@ -1,4 +1,5 @@
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/cartesian.jpg?raw=true)
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/articullated.jpg?raw=true)
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
