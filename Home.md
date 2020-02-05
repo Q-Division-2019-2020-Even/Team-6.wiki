@@ -10,7 +10,7 @@
 |4|picking and dropping rate|should pick and drop 3 objects in 5 min|constraints|
 |5|what kind of objects should machine pick|light weight object|constraint|
 |6|What is deadline for this project|3 months|constraints|
-|7|How much machine can cost|4000 Rs|Constraints|
+|7|How much machine can cost|5000 Rs|Constraints|
 |8|What other features do want?|repeatable movement,notification for overload,should recognize assembly line|functions|
 
 # Basic Survey and Requirements
@@ -32,7 +32,7 @@
 |-|-|
 |1|Machine should be less weight|
 |2|Should pick 3 objects in 5 min|
-|3|Cost of the machine should be within the 50000|
+|3|Cost of the machine should be within the 5000|
 |4|size of the machine should be within the 5 cubic ft|
 |5|The machine should work continuously 3 hrs|
  # Functions
