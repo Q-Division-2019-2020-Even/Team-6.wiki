@@ -14,3 +14,9 @@
 |Portability|4|-|-|-|datum|
 |Use of Standard parts|6|0|+|+|datum|
 |Cost|3|-|+|-|datum|
+
+
+
+
+
+### The best design according to pugh chart is _**articulated robot**_
