@@ -9,8 +9,8 @@
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
-|Safety|9||||datum|
-|Ease of use|7||||datum|
-|Portability|4||||datum|
-|Use of Standard parts|6||||datum|
-|Cost|3||+|-|datum|
+|Safety|9|+|+|+|datum|
+|Ease of use|7|--|+|+|datum|
+|Portability|4|-|-|-|datum|
+|Use of Standard parts|6|0|+|+|datum|
+|Cost|3|-|+|-|datum|
