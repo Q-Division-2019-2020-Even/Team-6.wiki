@@ -6,7 +6,7 @@
 |--|----------|----------|---------|
 |1|Machine should be semi automatic|The machine should be  semi automatic.|objective|
 |2|Machine should be fixed or portable|The machine should be stationary|objective|
-|3|What should be size of the machine|25*30*75 cubic cm|Constraint|
+|3|What should be size of the machine|25x30x75 cubic cm|Constraint|
 |4|picking and dropping rate|should pick and drop 3 objects in 5 min|constraints|
 |5|what kind of objects should machine pick|light weight object|constraint|
 |6|What is deadline for this project|3 months|constraints|
@@ -34,7 +34,7 @@
 |1|Dimensions xyz|
 |2|Should pick 3 objects in 5 min|
 |3|Cost of the machine should be within the 5000|
-|4|size of the machine should be within the 25*30*75 cubic cm|
+|4|size of the machine should be within the 25x30x75 cubic cm|
 |5|The machine should work continuously 3 hrs|
  # Functions
 |Sl no|Functions|
@@ -49,6 +49,6 @@
 |8|Rotating base|
 
 PROBLEM DEFINITION:
-            Design a semi automatic robotic arm,which is able to do accurate work,it should be stationary and user friendly.Machine must not exceed the volume of 4 cubic ft,should be able to lift and drop 3 objects in 5 minutes,budget 
+            Design a semi automatic robotic arm,which is able to do accurate work,it should be stationary and user friendly.Machine must not exceed the volume of 25x30x75 cubic cm,should be able to lift and drop 3 objects in 5 minutes,budget 
 should not exceed Rs 5000 and it should work for 3 hours continuously.Machine should indicate the user before lifting heavy objects.
 
