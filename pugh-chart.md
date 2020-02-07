@@ -11,12 +11,53 @@
 |-|-|-|-|-|-|
 |Safety|9|+|+|+|datum|
 |Ease of use|7|--|+|+|datum|
-|Portability|4|-|-|-|datum|
-|Use of Standard parts|6|0|+|+|datum|
+|Semi automatic|4|-|-|-|datum|
+|Handling the object|6|0|+|+|datum|
 |Cost|3|-|+|-|datum|
 
 
 
+Justification
 
 
-### The best design according to pugh chart is _**articulated robot**_
+DESIGN 1
+
+|Sl no|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Safety|||
+|2|Ease of use|||
+|3|Semi automatic|||
+|4|Handling the object|||
+|5|Cost|||
+
+
+DESIGN 2
+
+|Sl no|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Safety|||
+|2|Ease of use|||
+|3|Semi automatic|||
+|4|Handling the object|||
+|5|Cost|||
+
+DESIGN 3
+
+|Sl no|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Safety|||
+|2|Ease of use|||
+|3|Semi automatic|||
+|4|Handling the object|||
+|5|Cost|||
+
+
+DESIGN 4
+
+|Sl no|Objective|Score given|Justification|
+|-|-|-|-|
+|1|Safety|||
+|2|Ease of use|||
+|3|Semi automatic|||
+|4|Handling the object|||
+|5|Cost|||
