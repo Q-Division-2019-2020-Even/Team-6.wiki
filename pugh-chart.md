@@ -5,7 +5,7 @@
 ## Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/kk3.jpg?raw=true)
 ## Design 4
-![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/kk4.jpg?raw=true)
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/img%202.jpg?raw=true)
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
