@@ -1,7 +1,7 @@
 ## Design 1
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/kk.jpg?raw=true)
 ## Design2
-![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/articullated.jpg?raw=true)
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/kk2.jpg?raw=true)
 ## Design 3
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/scara.jpg?raw=true)
 ## Design 4
