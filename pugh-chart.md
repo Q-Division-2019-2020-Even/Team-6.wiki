@@ -24,40 +24,40 @@ DESIGN 1
 
 |Sl no|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Safety|||
-|2|Ease of use|||
-|3|Semi automatic|||
-|4|Handling the object|||
-|5|Cost|||
+|1|Safety|7||
+|2|Ease of use|4||
+|3|Semi automatic|4||
+|4|Handling the object|5||
+|5|Cost|2||
 
 
 DESIGN 2
 
 |Sl no|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Safety|||
-|2|Ease of use|||
-|3|Semi automatic|||
-|4|Handling the object|||
-|5|Cost|||
+|1|Safety|8||
+|2|Ease of use|7||
+|3|Semi automatic|5||
+|4|Handling the object|6||
+|5|Cost|3||
 
 DESIGN 3
 
 |Sl no|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Safety|||
-|2|Ease of use|||
-|3|Semi automatic|||
-|4|Handling the object|||
-|5|Cost|||
+|1|Safety|7||
+|2|Ease of use|6||
+|3|Semi automatic|4||
+|4|Handling the object|5||
+|5|Cost|2||
 
 
 DESIGN 4
 
 |Sl no|Objective|Score given|Justification|
 |-|-|-|-|
-|1|Safety|||
-|2|Ease of use|||
-|3|Semi automatic|||
-|4|Handling the object|||
-|5|Cost|||
+|1|Safety|8||
+|2|Ease of use|7||
+|3|Semi automatic|5||
+|4|Handling the object|6||
+|5|Cost|3||
