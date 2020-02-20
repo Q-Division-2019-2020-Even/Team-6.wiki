@@ -13,7 +13,7 @@
 ### FLOW CHART
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/bsdk%203.jpg?raw=true)
 
-## ## Bill of materials:
+##  Bill of materials:
 |sl no|parts name|quantity|
 |-|-|-|
 |1|arduino mega|3|
