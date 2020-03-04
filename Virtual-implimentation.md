@@ -18,16 +18,15 @@
 |sl no|parts name|quantity|Fabrication|
 |-|-|-|-|
 |1|arduino mega 2560|1|-|
-|2|dc motors|3|-|
-|3|servo motors|1|-|
-|4|stepper motor|1|-|
-|5|bluetooth|1|-|
-|6|nut bolts|30|-|
-|7|male to male wires|25|-|
-|8|male to female|25|-|
-|9|wires|16|-|
-|10|foam sheet|50 * 50 cm|Needed|
-|11|acrylyc  sheet|100*25cm|Needed|
+|2|dc motors|4|-|
+|3|stepper motor|1|-|
+|4|bluetooth|1|-|
+|5|nut bolts|30|-|
+|6|male to male wires|25|-|
+|7|male to female|25|-|
+|8|wires|16|-|
+|9|foam sheet|50 * 50 cm|Needed|
+|10|acrylyc  sheet|100*25cm|Needed|
 
 
 FUNCTIONS
