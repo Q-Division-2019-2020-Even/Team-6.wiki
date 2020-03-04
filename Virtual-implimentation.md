@@ -12,11 +12,12 @@
 
 ### FLOW CHART
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/bsdk%203.jpg?raw=true)
-
+## Final Circuit
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Final%20circuit.png)
 ##  Bill of materials:
 |sl no|parts name|quantity|Fabrication|
 |-|-|-|-|
-|1|arduino mega|1|-|
+|1|arduino mega 2560|1|-|
 |2|dc motors|3|-|
 |3|servo motors|1|-|
 |4|stepper motor|1|-|
@@ -34,6 +35,7 @@ FUNCTIONS
 |-|-|
 |hold the object|gripper should close from 120 degree to 60 degree|
 |drop the object|gripper should open from 60 degree to 120 degree|
-|wrist rotation|run at 100 rpm and also move the screw by 2 cm|
+|wrist rotation|run at 10 rpm and also move the screw by 2 cm|
 |To and fro motion of base|Screw mechanism 15*20 cm|
 |Stability of the base|foam or acrylic sheet base with thickness 2 cm|
+|Holding the object|Servo gripper (low torque)|
