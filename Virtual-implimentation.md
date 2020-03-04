@@ -28,3 +28,12 @@
 |10|foam sheet|50 * 50 cm|Needed|
 |11|acrylyc  sheet|100*25cm|Needed|
 
+
+FUNCTIONS
+|Functions|Specifications|
+|-|-|
+|hold the object|gripper should close from 120 degree to 60 degree|
+|drop the object|gripper should open from 60 degree to 120 degree|
+|wrist rotation|run at 100 rpm and also move the screw by 2 cm|
+|To and fro motion of base|Screw mechanism 15*20 cm|
+|Stability of the base|foam or acrylic sheet base with thickness 2 cm|
