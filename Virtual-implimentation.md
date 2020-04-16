@@ -84,7 +84,16 @@ FUNCTIONS
 |Connector wire length: 32cm|
 |Futaba 3f (25 teeth) for driving spline/shaft|
 |6.2mm C1 standard spline (including teeth)|
+# 3D MODEL
+BASE
 
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Screenshot%20(30).png)
 
+
+
+ARM
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Screenshot%20(29).png)
+FINAL
+
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Screenshot%20(28).png)
