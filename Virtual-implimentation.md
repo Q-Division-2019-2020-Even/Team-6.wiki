@@ -39,3 +39,35 @@ FUNCTIONS
 |To and fro motion of base|Screw mechanism 15*20 cm|
 |Stability of the base|foam or acrylic sheet base with thickness 2 cm|
 |Holding the object|Servo gripper (low torque)|
+# Battery sizing
+|sl no|Actuator|Details|
+|-|-|-|
+|1|DC motor base|30 rpm|
+|2|DC motor arm|10 rpm|
+|3|Servo gripper|Low torque|
+DC motor
+RPM: 10 at 12V
+Total length: 46mm
+Motor diameter: 36mm
+Motor length: 25mm
+Brush type: Precious metal
+Gear head diameter: 37mm
+Gear head length: 21mm
+Output shaft: Centred
+Shaft diameter: 6mm
+Shaft length: 22mm
+Gear assembly: Spur
+Motor weight: 100gms
+Servo gripper
+Operating speed: 0.22±0.01 sec/60° (7.4v)
+Running current: 1400±30mA (7.4v)
+Stall torque: 19±0.20kg·cm (7.4v)
+Stall current: 3000±50mA (7.4v)
+Running life: > 180,000 Turns
+Temperature range: -10C to +50C
+Operating voltage: 4.8V to 8.4v
+Dual ball metal bearing
+All metal gears
+Connector wire length: 32cm
+Futaba 3f (25 teeth) for driving spline/shaft
+6.2mm C1 standard spline (including teeth)
