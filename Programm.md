@@ -34,7 +34,7 @@ const int timeout = 10000;       //define timeout of 10 sec<br>
 char menuOption = 0;<br>
 long time0;<br>
 
-// Setup the essentials for your circuit to work. It runs first every time your circuit is powered with electricity.
+// Setup the essentials for your circuit to work. It runs first every time your circuit is powered with electricity.<br>
 void setup() <br>
 {
     // Setup Serial which is useful for debugging<br>
@@ -56,72 +56,72 @@ void loop() <br>
     if(menuOption == '1') {
     // DC Motor - Hobby Motor Gear #1 - Test Code
     // The DC motor will turn on and off for 4000ms (4 sec)
-    dcMotor_1.on(200);<br>                        // 1. turns on
-    delay(4000);<br>                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
+    dcMotor_1.on(200);     // 1. turns on<br>
+    delay(4000);        // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or<br> shorter delay.<br>
     dcMotor_1.off();                   // 3. turns off<br>
     delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets<br> (4000) for a longer or shorter delay.<br>
 
     }
-    else if(menuOption == '2') <br>{
-    // DC Motor - Hobby Motor Gear #2 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)
-    dcMotor_2.on(200); <br>                       // 1. turns on
-    delay(4000);           <br>                  // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.<br>
-    dcMotor_2.off();        <br>               // 3. turns off
-    delay(4000);                <br>             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.<br>
+    else if(menuOption == '2') {<br>
+    // DC Motor - Hobby Motor Gear #2 - Test Code<br>
+    // The DC motor will turn on and off for 4000ms (4 sec)<br>
+    dcMotor_2.on(200);                       // 1. turns on<br>
+    delay(4000);                            // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
+    dcMotor_2.off();                       // 3. turns off
+    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
 
     }
-    else if(menuOption == '3') <br>{
+    else if(menuOption == '3') {
     // DC Motor - Hobby Motor Gear #3 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)<br>
-    dcMotor_3.on(200);                        // 1. turns on<br>
-    delay(4000);                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.<br>
-    dcMotor_3.off();                     <br>  // 3. turns off
-    delay(4000);                             <br>// 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.<br>
+    // The DC motor will turn on and off for 4000ms (4 sec)
+    dcMotor_3.on(200);                        // 1. turns on
+    delay(4000);                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
+    dcMotor_3.off();                       // 3. turns off
+    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
 
     }
-    else if(menuOption == '4') <br>{
+    else if(menuOption == '4') {
     // DC Motor - Hobby Motor Gear #4 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)<br>
-    dcMotor_4.on(200);                        // 1. turns on<br>
+    // The DC motor will turn on and off for 4000ms (4 sec)
+    dcMotor_4.on(200);                        // 1. turns on
     delay(4000);                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets<br> (4000) for a longer or shorter delay.<br>
-    dcMotor_4.off();<br>                       // 3. turns off
-    delay(4000);        <br>                     // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.<br>
+    dcMotor_4.off();                    // 3. turns off
+    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
 
 
 }
-    else if(menuOption == '5')<br> {
+    else if(menuOption == '5')  {
     // Relay Module #1 - Test Code
     // The relay will turn on and off for 500ms (0.5 sec)
     relayModule1_1.on();       // 1. turns on
-    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.<br>
+    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
     relayModule1_1.off();      // 3. turns off.
-    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.<br>
+    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
     }
     else if(menuOption == '6') {
     // Relay Module #2 - Test Code
     // The relay will turn on and off for 500ms (0.5 sec)
-    relayModule2_2.on();       // 1. turns on<br>
-    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.<br>
-    relayModule2_2.off();      // 3. turns off.<br>
-    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.<br>
+    relayModule2_2.on();       // 1. turns on
+    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
+    relayModule2_2.off();      // 3. turns off.
+    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
     }
     else if(menuOption == '7') {
     // Continuous Rotation Micro Servo - FS90R - Test Code
     // The servo will rotate CW in full speed, CCW in full speed, and will stop  with an interval of 2000 milliseconds (2 seconds)<br> 
-    servo360Micro.attach(SERVO360MICRO_PIN_SIG);<br>         // 1. attach the servo to correct pin to control it.
-    servo360Micro.write(180);<br>  // 2. turns servo CW in full speed. change the value in the brackets (180) to change the speed. As these numbers move closer to 90, the servo will move slower in that direction.
-    delay(2000); <br>                             // 3. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
+    servo360Micro.attach(SERVO360MICRO_PIN_SIG);         // 1. attach the servo to correct pin to control it.
+    servo360Micro.write(180);  // 2. turns servo CW in full speed. change the value in the brackets (180) to change the speed. As these numbers move closer to 90, the servo will move slower in that direction.
+    delay(2000);                            // 3. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
     servo360Micro.write(0);    // 4. turns servo CCW in full speed. change the value in the brackets (0) to change the speed. As these numbers move closer to 90, the servo will move slower in that direction.
     delay(2000);                              // 5. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
-    servo360Micro.write(90);<br>    // 6. sending 90 stops the servo 
+    servo360Micro.write(90);   // 6. sending 90 stops the servo 
     delay(2000);                              // 7. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
-    servo360Micro.detach();                    // 8. release the servo to conserve power. When detached the servo will NOT hold it's position under stress.<br>
+    servo360Micro.detach();                    // 8. release the servo to conserve power. When detached the servo will NOT hold it's position under stress.
     }
     
     if (millis() - time0 > timeout)
     {
-        menuOption = menu();<br>
+        menuOption = menu();
     }
     
 }
@@ -130,7 +130,7 @@ void loop() <br>
 
 // Menu function for selecting the components to be tested
 // Follow serial monitor for instrcutions
-char menu()<br>
+char menu()
 {
 
     Serial.println(F("\nWhich component would you like to test?"));<br>
@@ -169,10 +169,10 @@ char menu()<br>
             else<br>
             {
                 Serial.println(F("illegal input!"));
-                return 0;<br>
+                return 0;
             }
             time0 = millis();
-            return c;<br>
+            return c;
         }
     }
 }
