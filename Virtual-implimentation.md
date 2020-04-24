@@ -22,7 +22,7 @@
 |-|-|-|-|
 |1|arduino mega 2560|1|-|
 |2|dc motors|4|-|
-|3|stepper motor|1|-|
+|3| servo gripper|1|-|
 |4|bluetooth|1|-|
 |5|nut bolts|30|-|
 |6|male to male wires|25|-|
