@@ -13,7 +13,8 @@
 ### FLOW CHART
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/bsdk%203.jpg?raw=true)
 ## Final Circuit
-![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Final%20circuit.png)
+
+![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/Screenshot%20(55).png)
 ## Final flow chart
 ![](https://github.com/Q-Division-2019-2020-Even/Team-6/blob/master/IMG-20200305-WA0017.jpg)
 
@@ -30,7 +31,7 @@
 |8|wires|16|-|
 |9|foam sheet|50 * 50 cm|Needed|
 |10|acrylyc  sheet|100*25cm|Needed|
-|11|relay|1||
+|11|relay|2||
 
 FUNCTIONS
 |Functions|Specifications|
