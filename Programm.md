@@ -1,178 +1,116 @@
 code
-// Include Libraries<br>
-#include "Arduino.h"<br>
-#include "DCMotor.h"<br>
-#include "Relay.h"<br>
-#include "Servo.h"<br>
-
-
-// Pin Definitions<br>
-#define DCMOTOR_1_PIN_COIL1  5<br>
-#define DCMOTOR_2_PIN_COIL1  6<br>
-#define DCMOTOR_3_PIN_COIL1  9<br>
-#define DCMOTOR_4_PIN_COIL1  10<br>
-#define RELAYMODULE1_1_PIN_SIGNAL  2<br>
-#define RELAYMODULE2_2_PIN_SIGNAL  3<br>
-#define SERVO360MICRO_PIN_SIG  4<br>
 
 
 
-// Global variables and defines<br>
+/*
+    Input instuctions :-
+    *To move the base by 10cm forward - 'a'<br>
+    *To move the base by 10cm back - 'b'<br>
+    *To rotate the base 60 degrees clockwise - 'c'<br>
+    *To rotate the base 60 degrees anti-clockwise - 'd'<br>
+    *To lower the 1nd Arm by 4 sec - 'e' (dc motor anti clock wise rotation)<br>
+    *To raise the 1nd Arm by 4 sec - 'f' (dc motor clockwise rotation)<br>
+    *To lower the 2nd Arm by 4 sec - 'g'(dc motor anti clock wise rotation)<br>
+    *To raise the 2nd Arm by 4 sec - 'h' (dc motor clockwise rotation)<br>
+    *To make the Gripper to hold the Object - 'i'<br>
+    *To make the Gripper to leave the Object - 'j'<br>
+    
+*/
+#include <Servo.h><br>
 
-// object initialization<br>
-DCMotor dcMotor_1(DCMOTOR_1_PIN_COIL1);<br>
-DCMotor dcMotor_2(DCMOTOR_2_PIN_COIL1);<br>
-DCMotor dcMotor_3(DCMOTOR_3_PIN_COIL1);<br>
-DCMotor dcMotor_4(DCMOTOR_4_PIN_COIL1);<br>
-Relay relayModule1_1(RELAYMODULE1_1_PIN_SIGNAL);<br>
-Relay relayModule2_2(RELAYMODULE2_2_PIN_SIGNAL);<br>
-Servo servo360Micro;<br>
-
-
-// define vars for testing menu<br>
-const int timeout = 10000;       //define timeout of 10 sec<br>
-char menuOption = 0;<br>
-long time0;<br>
-
-// Setup the essentials for your circuit to work. It runs first every time your circuit is powered with electricity.<br>
 void setup() <br>
 {
-    // Setup Serial which is useful for debugging<br>
-    // Use the Serial Monitor to view printed messages<br>
-    Serial.begin(9600);<br>
-    while (!Serial) ; // wait for serial port to connect. Needed for native USB<br>
-    Serial.println("start");<br>
-    
-    
-    menuOption = menu();<br>
-    
+  Serial.begin(9600);<br>
+  pinMode(13,OUTPUT);  //Lead Screw Motor<br>
+  pinMode(8,OUTPUT);  //Lead Screw Motor<br>
+  pinMode(12,OUTPUT);  //Base Rotation Motor<br>
+  pinMode(7,OUTPUT);  //Base Rotation Motor<br>
+  pinMode(10,OUTPUT); //1nd Arm Bending Motor<br>
+  pinMode(5,OUTPUT); //1nd Arm Bending Motor<br>
+  pinMode(11,OUTPUT);//2nd Arm Bending Motor<br>
+  pinMode(6,OUTPUT);//2nd Arm Bending Motor<br>
+   Grip.attach(31);  // Configures the Servo in Gripper onto pin 31 with Servo object<br>
 }
-
-// Main logic of your circuit. It defines the interaction between the components you selected. After setup, it runs over and over again, in an eternal loop.<br>
 void loop() <br>
 {
-    
-    
-    if(menuOption == '1') {
-    // DC Motor - Hobby Motor Gear #1 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)
-    dcMotor_1.on(200);     // 1. turns on<br>
-    delay(4000);        // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or<br> shorter delay.<br>
-    dcMotor_1.off();                   // 3. turns off<br>
-    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets<br> (4000) for a longer or shorter delay.<br>
-
-    }
-    else if(menuOption == '2') {<br>
-    // DC Motor - Hobby Motor Gear #2 - Test Code<br>
-    // The DC motor will turn on and off for 4000ms (4 sec)<br>
-    dcMotor_2.on(200);                       // 1. turns on<br>
-    delay(4000);                            // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
-    dcMotor_2.off();                       // 3. turns off
-    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
-
-    }
-    else if(menuOption == '3') {
-    // DC Motor - Hobby Motor Gear #3 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)
-    dcMotor_3.on(200);                        // 1. turns on
-    delay(4000);                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
-    dcMotor_3.off();                       // 3. turns off
-    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
-
-    }
-    else if(menuOption == '4') {
-    // DC Motor - Hobby Motor Gear #4 - Test Code
-    // The DC motor will turn on and off for 4000ms (4 sec)
-    dcMotor_4.on(200);                        // 1. turns on
-    delay(4000);                             // 2. waits 4000 milliseconds (4 sec). change the value in the brackets<br> (4000) for a longer or shorter delay.<br>
-    dcMotor_4.off();                    // 3. turns off
-    delay(4000);                             // 4. waits 4000 milliseconds (4 sec). change the value in the brackets (4000) for a longer or shorter delay.
-
-
-}
-    else if(menuOption == '5')  {
-    // Relay Module #1 - Test Code
-    // The relay will turn on and off for 500ms (0.5 sec)
-    relayModule1_1.on();       // 1. turns on
-    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
-    relayModule1_1.off();      // 3. turns off.
-    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
-    }
-    else if(menuOption == '6') {
-    // Relay Module #2 - Test Code
-    // The relay will turn on and off for 500ms (0.5 sec)
-    relayModule2_2.on();       // 1. turns on
-    delay(500);             // 2. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
-    relayModule2_2.off();      // 3. turns off.
-    delay(500);             // 4. waits 500 milliseconds (0.5 sec). Change the value in the brackets (500) for a longer or shorter delay in milliseconds.
-    }
-    else if(menuOption == '7') {
-    // Continuous Rotation Micro Servo - FS90R - Test Code
-    // The servo will rotate CW in full speed, CCW in full speed, and will stop  with an interval of 2000 milliseconds (2 seconds)<br> 
-    servo360Micro.attach(SERVO360MICRO_PIN_SIG);         // 1. attach the servo to correct pin to control it.
-    servo360Micro.write(180);  // 2. turns servo CW in full speed. change the value in the brackets (180) to change the speed. As these numbers move closer to 90, the servo will move slower in that direction.
-    delay(2000);                            // 3. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
-    servo360Micro.write(0);    // 4. turns servo CCW in full speed. change the value in the brackets (0) to change the speed. As these numbers move closer to 90, the servo will move slower in that direction.
-    delay(2000);                              // 5. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
-    servo360Micro.write(90);   // 6. sending 90 stops the servo 
-    delay(2000);                              // 7. waits 2000 milliseconds (2 sec). change the value in the brackets (2000) for a longer or shorter delay in milliseconds.
-    servo360Micro.detach();                    // 8. release the servo to conserve power. When detached the servo will NOT hold it's position under stress.
-    }
-    
-    if (millis() - time0 > timeout)
-    {
-        menuOption = menu();
-    }
-    
-}
-
-
-
-// Menu function for selecting the components to be tested
-// Follow serial monitor for instrcutions
-char menu()
-{
-
-    Serial.println(F("\nWhich component would you like to test?"));<br>
-    Serial.println(F("(1) DC Motor - Hobby Motor Gear #1"));<br>
-    Serial.println(F("(2) DC Motor - Hobby Motor Gear #2"));<br>
-    Serial.println(F("(3) DC Motor - Hobby Motor Gear #3"));<br>
-    Serial.println(F("(4) DC Motor - Hobby Motor Gear #4"));<br>
-    Serial.println(F("(5) Relay Module #1"));<br>
-    Serial.println(F("(6) Relay Module #2"));<br>
-    Serial.println(F("(7) Continuous Rotation Micro Servo - FS90R"));<br>
-    Serial.println(F("(menu) send anything else or press on board reset button\n"));<br>
-    while (!Serial.available());<br>
-<br>
-
-// Read data from serial monitor if received
-    while (Serial.available())<br> 
-    {
-        char c = Serial.read();<br>
-        if (isAlphaNumeric(c)) <br>
-        {   
-            
-            if(c == '1') <br>
-          Serial.println(F("Now Testing DC Motor - Hobby Motor Gear #1"));<br>
-        else if(c == '2') <br>
-          Serial.println(F("Now Testing DC Motor - Hobby Motor Gear #2"));<br>
-        else if(c == '3') <br>
-          Serial.println(F("Now Testing DC Motor - Hobby Motor Gear #3"));<br>
-        else if(c == '4') <br>
-          Serial.println(F("Now Testing DC Motor - Hobby Motor Gear #4"));
-        else if(c == '5') <br>
-          Serial.println(F("Now Testing Relay Module #1"));
-        else if(c == '6') <br>
-          Serial.println(F("Now Testing Relay Module #2"));
-        else if(c == '7') <br>
-          Serial.println(F("Now Testing Continuous Rotation Micro Servo - FS90R"));
-            else<br>
-            {
-                Serial.println(F("illegal input!"));
-                return 0;
-            }
-            time0 = millis();
-            return c;
+  char data=Serial.read();  //Reads the Input from the Serial Monitor which is obtained through Bluetooth Module<br>
+  if(data=='a')<br>
+  {
+    digitalWrite(13,HIGH); //Rotates the Lead Screw Motor Clockwise for 20 Seconds <br>
+    digitalWrite(8,LOW);  //Makes the Base move forward by 10cm<br>
+    delay(20000);<br>
+    digitalWrite(13,LOW);  //Stops the Motor<br>
+    digitalWrite(8,LOW);<br>
+  }
+  else if(data=='b')<br>
+  {
+    digitalWrite(13,LOW); //Rotates the Lead Screw Motor Anti-Clockwise for 20 Seconds <br>
+    digitalWrite(8,HIGH); //Makes the Base to come back by 8cm<br>
+    delay(20000);<br>
+    digitalWrite(13,LOW);  //Stops the Motor<br>
+    digitalWrite(8,LOW);<br>
+  }
+  else if(data=='c')<br>
+  {
+    digitalWrite(12,HIGH); //Rotates the Motor placed on the Base Clockwise for 1 second<br>
+    digitalWrite(7,LOW);  //Rotates the Base Clockwise by 60 degrees <br>
+    delay(1000);<br>
+    digitalWrite(12,LOW);  //Halts the Rotation of the Base<br>
+    digitalWrite(7,LOW);<br>
+  }
+   else if(data=='d')<br>
+  {
+    digitalWrite(12,LOW); //Rotates the Motor placed on the Base Anti-Clockwise for 1 second<br>
+    digitalWrite(7,HIGH); //Rotates the Base Anti-Clockwise by 60 degrees <br>
+    delay(1000);<br>
+    digitalWrite(12,LOW);  //Halts the Rotation of the Base<br>
+    digitalWrite(7,LOW);<br>
+  }
+   else if(data=='e')<br>
+  {
+    digitalWrite(11,HIGH); //Rotates the Motor placed between 1st and 2nd Arm, Clockwise for 800 milli-seconds<br>
+    digitalWrite(6,LOW); //Lowers the 2nd Arm by 40 degrees <br>
+    delay(800);
+    digitalWrite(11,LOW);  //Halts the Movement of 2nd Arm<br>
+    digitalWrite(6,LOW);<br>
+  }<br>
+   else if(data=='f')<br>
+  {
+    digitalWrite(11,LOW); //Rotates the Motor placed between 1st and 2nd Arm, Anti-Clockwise for 800 milli-seconds<br>
+    digitalWrite(6,HIGH); //Raises the 2nd Arm by 40 degrees <br>
+    delay(800);<br>
+    digitalWrite(11,LOW);  //Halts the Movement of 2nd Arm<br>
+    digitalWrite(6,LOW);<br>
+  }
+   else if(data=='g')<br>
+  {
+    digitalWrite(10,HIGH); //Rotates the Motor placed between 1st and 2nd Arm, Clockwise for 800 milli-seconds<br>
+    digitalWrite(5,LOW); //Lowers the 2nd Arm by 40 degrees <br>
+    delay(800);
+    digitalWrite(11,LOW);  //Halts the Movement of 2nd Arm<br>
+    digitalWrite(5,LOW);<br>
+  }<br>
+   else if(data=='h')<br>
+  {
+    digitalWrite(11,LOW); //Rotates the Motor placed between 1st and 2nd Arm, Anti-Clockwise for 800 milli-seconds<br>
+    digitalWrite(5,HIGH); //Raises the 2nd Arm by 40 degrees <br>
+    delay(800);<br>
+    digitalWrite(11,LOW);  //Halts the Movement of 2nd Arm<br>
+    digitalWrite(5,LOW);<br>
+  }
+  else if(data=='i') // Clenches the gripper<br>
+  {
+    for(gripos=0; gripos<=90; armpos++) //loop to increment the position of Servo in each iteration by 1 degree upto 90 degree<br>
+        {
+          Grip.write(armpos);  //Commands the Toy Servo in Gripper to go to the position in variable 'gripos'
+          delay(10);  //Waits 10 milli-seconds to go to that position<br>
         }
-    }
-}
+  }<br>
+  else if(data=='j') //Un-Clenches the Gripper<br>
+  {
+    for(gripos=90; gripos>=0; armpos--) //loop to decrement the position of Servo in each iteration by 1 degree upto 0 degree<br>
+        {
+          Grip.write(armpos);  //Commands the Toy Servo in Gripper to go to the position in variable 'gripos'
+          delay(10);  //Waits 10 milli-seconds to go to that position<br>
+        }
+  }
