@@ -24,14 +24,14 @@
 |1|arduino mega 2560|1|-|
 |2|dc motors|4|-|
 |3| servo gripper|1|-|
-|4|bluetooth|1|-|
+|4|bluetooth & bread board|1|-|
 |5|nut bolts|30|-|
 |6|male to male wires|25|-|
 |7|male to female|25|-|
 |8|wires|16|-|
 |9|foam sheet|50 * 50 cm|Needed|
 |10|acrylyc  sheet|100*25cm|Needed|
-|11|relay|2||
+|11|relay|4||
 
 FUNCTIONS
 |Functions|Specifications|
